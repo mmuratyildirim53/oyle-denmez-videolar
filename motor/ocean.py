@@ -107,9 +107,9 @@ def frame(t):
       a=ez((1300-y)/90)*ez((y-520)/60);c.new_path();c.set_source_rgba(*Y,.75*a);c.set_line_width(4);c.set_dash([22,14]);c.move_to(0,y);c.line_to(W,y);c.stroke();c.set_dash([]);text(c,s,50,y-18,40,Y,a,al='l',stroke=9)
   # everest upside down, true scale slope close to tip
   if 7800<d<9350:
-    c.new_path();n=56;ri=[(8849-i*24,(i*24)*.27*(1+.22*math.sin(i*2.3))) for i in range(n)];x=175
+    c.new_path();n=21;ri=[(8849-i*24,(i*24)*.36*(1+.22*math.sin(i*2.3))) for i in range(n)];x=175
     pL=[(x-w*PPM*.9,sy(m,d)) for m,w in ri];pR=[(x+w*PPM*.8+10*math.sin(i*4),sy(m,d)) for i,(m,w) in enumerate(ri)]
-    c.move_to(*pL[0]);[c.line_to(*p) for p in pL[1:]];[c.line_to(*p) for p in pR[::-1]];c.close_path();c.set_source_rgba(.22,.23,.31,1);c.fill_preserve();c.set_source_rgba(.55,.6,.75,.8);c.set_line_width(4);c.stroke()
+    c.move_to(*pL[0]);[c.line_to(*p) for p in pL[1:]];[c.line_to(*p) for p in pR[::-1]];c.close_path();y0,y1=sy(8849-470,d),sy(8849-200,d);g=C.LinearGradient(0,y0,0,y1);g.add_color_stop_rgba(0,.22,.23,.31,0);g.add_color_stop_rgba(1,.24,.25,.34,1);c.set_source(g);c.fill_preserve();g=C.LinearGradient(0,y0,0,y1);g.add_color_stop_rgba(0,.55,.6,.75,0);g.add_color_stop_rgba(1,.55,.6,.75,.8);c.set_source(g);c.set_line_width(4);c.stroke()
     c.move_to(*pL[0]);[c.line_to(*p) for p in pL[1:8]];[c.line_to(pL[i][0]*.45+pR[i][0]*.55,pL[i][1]+(30 if i%2 else -12)) for i in range(7,0,-1)];c.close_path();c.set_source_rgba(.88,.92,1,.92);c.fill()
   for m,ox,k,p in CR:
     y=sy(m,d)
