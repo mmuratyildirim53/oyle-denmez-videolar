@@ -24,9 +24,14 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 3. Başlık, açıklama, etiket gir ve üçünün de dolduğunu metin olarak kontrol et. Çocuklar için değil; ücretli tanıtım yok; yapay zeka kullanımı Evet.
 4. Kontroller sorunsuz bitince planla veya yayınla.
 
+## Öğrenilenler
+- Tam çıktıdan önce her nesnenin ekrana giriş ve çıkış anını da kontrol et (002'de Everest'in üst kenarı kesik görünmüştü).
+- Studio'da açıklama kutusunu tıklama yerine script ile odakla (id=textbox, ikinci kutu), sonra yaz.
+- Kanal adı değişikliği ayrı takip ediliyor, dokunma.
+
 ## Yayınlananlar
-001 Işık hızında 60 saniye (Güneş'ten çıkış)
-002 60 saniyede okyanusun dibi
+001 Işık hızında 60 saniye (Güneş'ten çıkış): j9qOEZcXHso
+002 60 saniyede okyanusun dibi: I3lbR5maDUU (tKXckbspMJw eski hatalı kopya, gizli kalsın)
 
 ## Sıradaki konular
 003 60 saniyede uzaya düz yukarı çıkış (Kármán hattı 100 km; ISS'ye yetişir mi?)
