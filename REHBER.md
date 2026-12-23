@@ -24,6 +24,9 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 3. Başlık, açıklama, etiket gir ve üçünün de dolduğunu metin olarak kontrol et. Çocuklar için değil; ücretli tanıtım yok; yapay zeka kullanımı Evet.
 4. Kontroller sorunsuz bitince planla veya yayınla.
 
+## Günlük sayım
+- 001 ve 002, 23 Aralık 2026'nın videolarıdır; gece yarısını geçtikten sonra yayına girdikleri için tarihleri 24 Aralık görünür. 24 Aralık'ın günlük videosu sayılmazlar: 24 Aralık'ta 003 üretilip 21:00'e planlanır.
+
 ## Öğrenilenler
 - Tam çıktıdan önce her nesnenin ekrana giriş ve çıkış anını da kontrol et (002'de Everest'in üst kenarı kesik görünmüştü).
 - Studio'da açıklama kutusunu tıklama yerine script ile odakla (id=textbox, ikinci kutu), sonra yaz.
