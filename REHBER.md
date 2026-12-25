@@ -25,6 +25,7 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 4. Kontroller sorunsuz bitince planla veya yayınla.
 
 ## Günlük sayım
+- 26-31 Aralık 2026 videoları (005-010) 25 Aralık'ta topluca üretildi ve her gün 15:00'e (İstanbul) planlandı. Bu günlerde YENİ VİDEO ÜRETME, depoya da ekleme: listeden planlı olduğunu kontrol et ve bitir. Tarayıcıya ulaşılamasa bile bu geçerli. Sıradaki yeni video 1 Ocak 2027 içindir.
 - 001 ve 002, 23 Aralık 2026'nın videolarıdır; gece yarısını geçtikten sonra yayına girdikleri için tarihleri 24 Aralık görünür. 24 Aralık'ın günlük videosu sayılmazlar: 24 Aralık'ta 003 üretilip 21:00'e planlanır.
 
 ## Öğrenilenler
@@ -36,20 +37,23 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 - 004: çizgi roman sayfası; 3x3 kare, her karede gerçek zamanlı sayaç, ortadaki gizli kare finalde açılıyor; müzikte her kare kendi çalgısını ekliyor. Aynı düzeni tekrar kullanma. tts.py artık yalnız adı verilen videoyu üretir (`python3 tts.py minute`).
 - Çizimde ölçek 0 olursa cairo hata verir; açılan nesnelerde 0'ı atla. Tam çıktıdan önce tek kare kontrolü bunu yakalamayabilir.
 - Studio'da planlama saati yazılarak değişmiyor: önce tarihi takvimden seç, sonra saat kutusunu açıp listeden (tp-yt-paper-item) "9:00 PM" öğesine tıkla. Doğru video bağlantısı Visibility adımında görünür.
-- Kanal adı değişikliği ayrı takip ediliyor, dokunma.
+- Kanal adı 60 Seconds Out oldu, dokunma.
+- 005-010'un kodu motor2/ klasöründe (metinler lines.py, her videoya ayrı müzik audio.py). Aynı görsel dünyaları tekrar kullanma.
 
 ## Yayınlananlar
 001 Işık hızında 60 saniye (Güneş'ten çıkış): j9qOEZcXHso
 002 60 saniyede okyanusun dibi: I3lbR5maDUU (tKXckbspMJw eski hatalı kopya, gizli kalsın)
 003 60 saniyede düz yukarı uzaya (dikey otoyolda kırmızı araba, 100 km; 24 Aralık 2026'nın videosu): ZLyUpUBRtNw
 004 Dünya'da 60 saniyede olanlar (çizgi roman, 8 sayaç, finalde yörüngede 1.787 km; 25 Aralık 2026'nın videosu, 21:00 beklenmeden yayınlandı): qLy9_fcK8iM
+005 Dünya tarihi 60 saniyede (kâğıt diorama; 26 Aralık)
+006 6 dünyada 60 saniye düşüş (bölünmüş ekran; 27 Aralık)
+007 60 saniyelik yarış: salyangozdan ışığa (piksel oyun; 28 Aralık)
+008 Kum tanesinden Güneş'e ikiye katlanma (düz renk, yüzlü top; 29 Aralık)
+009 60 saniyede Dünya'nın merkezi (eski poster; 30 Aralık)
+010 2026 yılın 60 saniyede (takvim halkası; 31 Aralık)
 
 ## Sıradaki konular
-005 Bir kum tanesinden Güneş'e 60 saniyelik boyut yolculuğu
-006 60 saniyede Dünya'nın merkezine iniş
-007 Dünya tarihi 60 saniyeye sığsa (insanlar son kaç milisaniyede?)
-008 Bir atomun içine 60 saniyelik yakınlaşma
-009 Ses hızında 60 saniye ile ışık hızında 60 saniye
-010 Samanyolu'ndan dışarı 60 saniyelik uzaklaşma
-011 60 saniyede Ay'a doğru: Apollo hızıyla ne kadar yol alınır?
-012 Bir gökdelenden kâğıt uçak, tüy ve bilye aynı anda bırakılırsa: 60 saniyede düşüşler (Dünya, Ay, Mars)
+011 Bir atomun içine 60 saniyelik yakınlaşma
+012 Samanyolu'ndan dışarı 60 saniyelik uzaklaşma
+013 60 saniyede Ay'a doğru: Apollo hızıyla ne kadar yol alınır?
+014 60 saniyede bir yağmur damlasının yolculuğu
