@@ -1,8 +1,10 @@
-import numpy as np,soundfile as sf,json
+import numpy as np,soundfile as sf,json,sys
+# usage: python3 tts.py [name ...]
 from kokoro_onnx import Kokoro
 from lines import L
 k=Kokoro('../k.onnx','../v.bin'); out={}
-for n,v in (('light','am_michael'),('ocean','bm_george'),('drive','am_puck')):
+for n,v in (('light','am_michael'),('ocean','bm_george'),('drive','am_puck'),('minute','af_heart')):
+  if sys.argv[1:] and n not in sys.argv[1:]:continue
   d=L[n];sr=24000;tot=np.zeros(int((d['T0']+d['end']+1)*sr),np.float32);r=[]
   for i,(t,s) in enumerate(d['lines']):
     a,_=k.create(s,voice=v,speed=1.05 if n=='ocean' else 1.08,lang='en-gb' if n=='ocean' else 'en-us')
