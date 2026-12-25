@@ -35,13 +35,14 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 - 003: sayaç ve bilgiler otoyol tabelası; takip kamerası, yan kamera ve ölçekli harita arasında kesmeler. Aynı düzeni tekrar kullanma.
 - 004: çizgi roman sayfası; 3x3 kare, her karede gerçek zamanlı sayaç, ortadaki gizli kare finalde açılıyor; müzikte her kare kendi çalgısını ekliyor. Aynı düzeni tekrar kullanma. tts.py artık yalnız adı verilen videoyu üretir (`python3 tts.py minute`).
 - Çizimde ölçek 0 olursa cairo hata verir; açılan nesnelerde 0'ı atla. Tam çıktıdan önce tek kare kontrolü bunu yakalamayabilir.
+- Studio'da planlama saati yazılarak değişmiyor: önce tarihi takvimden seç, sonra saat kutusunu açıp listeden (tp-yt-paper-item) "9:00 PM" öğesine tıkla. Doğru video bağlantısı Visibility adımında görünür.
 - Kanal adı değişikliği ayrı takip ediliyor, dokunma.
 
 ## Yayınlananlar
 001 Işık hızında 60 saniye (Güneş'ten çıkış): j9qOEZcXHso
 002 60 saniyede okyanusun dibi: I3lbR5maDUU (tKXckbspMJw eski hatalı kopya, gizli kalsın)
 003 60 saniyede düz yukarı uzaya (dikey otoyolda kırmızı araba, 100 km; 24 Aralık 2026'nın videosu): ZLyUpUBRtNw
-004 Dünya'da 60 saniyede olanlar (çizgi roman, 8 sayaç, finalde yörüngede 1.787 km; 25 Aralık 2026'nın videosu): yükleme bekliyor
+004 Dünya'da 60 saniyede olanlar (çizgi roman, 8 sayaç, finalde yörüngede 1.787 km; 25 Aralık 2026'nın videosu, 21:00'e planlandı): qLy9_fcK8iM
 
 ## Sıradaki konular
 005 Bir kum tanesinden Güneş'e 60 saniyelik boyut yolculuğu
