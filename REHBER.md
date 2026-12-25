@@ -37,6 +37,7 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 - 004: çizgi roman sayfası; 3x3 kare, her karede gerçek zamanlı sayaç, ortadaki gizli kare finalde açılıyor; müzikte her kare kendi çalgısını ekliyor. Aynı düzeni tekrar kullanma. tts.py artık yalnız adı verilen videoyu üretir (`python3 tts.py minute`).
 - Çizimde ölçek 0 olursa cairo hata verir; açılan nesnelerde 0'ı atla. Tam çıktıdan önce tek kare kontrolü bunu yakalamayabilir.
 - Studio'da planlama saati yazılarak değişmiyor: önce tarihi takvimden seç, sonra saat kutusunu açıp listeden (tp-yt-paper-item) "9:00 PM" öğesine tıkla. Doğru video bağlantısı Visibility adımında görünür.
+- Her videodan sonra Studio sayfasını yenile. Tarih ve saati kutudan okuyup doğrulamadan Schedule'a BASMA (takvim bazen açılmıyor; varsayılan ertesi gün 12:00 AM). Yükleme bitmeden sayfadan çıkma. Başlık ve açıklama meta.json + execCommand('insertText') ile giriliyor.
 - Kanal adı 60 Seconds Out oldu, dokunma.
 - 005-010'un kodu motor2/ klasöründe (metinler lines.py, her videoya ayrı müzik audio.py). Aynı görsel dünyaları tekrar kullanma.
 
@@ -45,12 +46,12 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 002 60 saniyede okyanusun dibi: I3lbR5maDUU (tKXckbspMJw eski hatalı kopya, gizli kalsın)
 003 60 saniyede düz yukarı uzaya (dikey otoyolda kırmızı araba, 100 km; 24 Aralık 2026'nın videosu): ZLyUpUBRtNw
 004 Dünya'da 60 saniyede olanlar (çizgi roman, 8 sayaç, finalde yörüngede 1.787 km; 25 Aralık 2026'nın videosu, 21:00 beklenmeden yayınlandı): qLy9_fcK8iM
-005 Dünya tarihi 60 saniyede (kâğıt diorama; 26 Aralık)
-006 6 dünyada 60 saniye düşüş (bölünmüş ekran; 27 Aralık)
-007 60 saniyelik yarış: salyangozdan ışığa (piksel oyun; 28 Aralık)
-008 Kum tanesinden Güneş'e ikiye katlanma (düz renk, yüzlü top; 29 Aralık)
-009 60 saniyede Dünya'nın merkezi (eski poster; 30 Aralık)
-010 2026 yılın 60 saniyede (takvim halkası; 31 Aralık)
+005 Dünya tarihi 60 saniyede (kâğıt diorama; 26 Aralık): A5Suy5qHs8U
+006 6 dünyada 60 saniye düşüş (bölünmüş ekran; 27 Aralık): Icq_H1KUROs
+007 60 saniyelik yarış: salyangozdan ışığa (piksel oyun; 28 Aralık): 0v42dy-_u5E
+008 Kum tanesinden Güneş'e ikiye katlanma (düz renk, yüzlü top; 29 Aralık): NzMQqx0CtIk
+009 60 saniyede Dünya'nın merkezi (eski poster; 30 Aralık): eLcAxC5uPj4
+010 2026 yılın 60 saniyede (takvim halkası; 31 Aralık): 7A51_HYFzv8
 
 ## Sıradaki konular
 011 Bir atomun içine 60 saniyelik yakınlaşma
