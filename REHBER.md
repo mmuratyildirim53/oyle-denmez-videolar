@@ -42,7 +42,7 @@ Sıra: lines.py'ye metin ekle, tts.py (OVERLAP çıkmamalı), `python3 X.py stil
 001 Işık hızında 60 saniye (Güneş'ten çıkış): j9qOEZcXHso
 002 60 saniyede okyanusun dibi: I3lbR5maDUU (tKXckbspMJw eski hatalı kopya, gizli kalsın)
 003 60 saniyede düz yukarı uzaya (dikey otoyolda kırmızı araba, 100 km; 24 Aralık 2026'nın videosu): ZLyUpUBRtNw
-004 Dünya'da 60 saniyede olanlar (çizgi roman, 8 sayaç, finalde yörüngede 1.787 km; 25 Aralık 2026'nın videosu, 21:00'e planlandı): qLy9_fcK8iM
+004 Dünya'da 60 saniyede olanlar (çizgi roman, 8 sayaç, finalde yörüngede 1.787 km; 25 Aralık 2026'nın videosu, 21:00 beklenmeden yayınlandı): qLy9_fcK8iM
 
 ## Sıradaki konular
 005 Bir kum tanesinden Güneş'e 60 saniyelik boyut yolculuğu
